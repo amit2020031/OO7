@@ -1,0 +1,6 @@
+zod
+langchain-core
+langchain
+langgraph
+langchain[OpenAI]
+pydantic

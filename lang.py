@@ -7,13 +7,6 @@ Original file is located at
     https://colab.research.google.com/drive/1g5FjMGXfwzUyNWBVnfz5zpqxzXGzhEBB
 """
 
-!pip install zod
-!pip install langchain-core
-!pip install langchain
-!pip install langgraph
-!pip install "langchain[OpenAI]"
-!pip install pydantic
-
 import os
 from langchain_core.tools import tool
 from langchain.chat_models import init_chat_model
